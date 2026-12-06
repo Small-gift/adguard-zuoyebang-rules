@@ -39,7 +39,7 @@
 2. 点击 **添加自定义过滤器** -> **从 URL 添加**。
 3. 输入规则 Raw 链接https://raw.githubusercontent.com/Small-gift/adguard-zuoyebang-rules/main/rules.txt
 或者使用加速连接
-https://gcore.jsdelivr.net/gh/Small-gift/adguard-zuoyebang-rules@main/rules.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/Small-gift/adguard-zuoyebang-rules/main/rules.txt
 
 ## 🤝 贡献与反馈
 如果您发现新的广告域名或规则失效，欢迎提交 Issues 或 Pull Requests。
