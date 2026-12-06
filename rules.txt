@@ -3,7 +3,7 @@
 ! Description: 拦截作业帮、快对作业等App内的广告、日志、商城推广模块
 
 ! Homepage: https://github.com/Small-gift/adguard-zuoyebang-rules
-! Expires: 1 day
+! Version: 20261206
 
 ! ==========================================
 ! 作业帮 & 快对作业 去广告规则
