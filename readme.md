@@ -47,7 +47,7 @@ https://gcore.jsdelivr.net/gh/Small-gift/adguard-zuoyebang-rules@main/rules.txt
 ## 📄 开源协议
 本项目基于 MIT License 协议开源。
 
-这些规则是作者本人自己抓包许久才找到的，可以给本项目做个宣传或者点个Star，感谢你对本项目的支持
+这些规则是作者本人自己抓包许久才找到的，可以给本项目做个宣传或者点个Star，感谢你可以为本项目做出支持
 
 ## 📋 规则列表（按主域名分组）
 
