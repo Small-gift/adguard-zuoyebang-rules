@@ -7,6 +7,7 @@
 
 ! ==========================================
 ! 作业帮 & 快对作业 去广告规则
+
 ! ==========================================
 
 ! --- 一、广告与追踪拦截 (Ads & Tracking) ---
@@ -29,6 +30,10 @@
 ||apivip.zuoyebang.com^
 ||vip.zuoyebang.com^
 ||viprec.zuoyebang.com^
+||apivip.zybang.com^
+||vip.cdnjtzy.com^
+||vip-1.cdnjtzy.com^
+||vip-2.cdnjtzy.com^
 
 ! --- 三、商城与销售推广 (Mall & Promotion) ---
 ||sellgoods-z.cdnjtzy.com^
@@ -41,17 +46,25 @@
 ||sell-ssr-3.cdnjtzy.com^
 ||mall-ssr.cdnjtzy.com^
 ||mall.zuoyebang.com^
+||c2-sell.zuoyebang.com^
+||c1-sell.zuoyebang.com^
+||sellgoods-z-2.cdnjtzy.com^
+||c3-sell.zuoyebang.com^
+||sellcommon-z.cdnjtzy.com^
+||sellcommon-z-1.cdnjtzy.com^
 
 ! --- 四、营销活动与用户内容 (Activities & UGC) ---
 ||activities.zuoyebang.com^
 ||competition.zuoyebang.com^
 ||ugc.zuoyebang.com^
 ||user-vue.zuoyebang.com^
+||kefu.zuoyebang.com^
+||ptactivity.zuoyebang.com^
 
 ! --- 五、第三方组件与其它 (Third-party & Others) ---
 ||fengniaojianzhan.com^
 ||fengniaocdn.cdnjtzy.com^
 ||fengniao.bangbangkids.cn^
 ||app.zhaoqiqslx.com^
-
-! Ai太好用了你们知道吗
+||gth5.zuoyebang.com^
+||syh.yukeweb.com^
